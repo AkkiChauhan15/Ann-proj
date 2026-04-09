@@ -1,6 +1,7 @@
 # 🚀 Google Play Store ML Pipeline Dashboard
 
 This project is an interactive Machine Learning web application built using Streamlit, Python, and Scikit-Learn. It was designed for the CA-2 Project Exhibition (Machine Learning & ANN) to demonstrate a complete, end-to-end ML pipeline.
+here is the link to access : https://appplaystore-ml-pipeline-dashboard-pox9hy2lkl2t5nldf4p8jb.streamlit.app/
 
 ## 📋 Overview
 The application allows users to upload the Google Play Store dataset, clean it, perform exploratory data analysis, select features, train machine learning models (Regression or Classification), and evaluate their performance—all through a visually appealing, interactive web interface.
